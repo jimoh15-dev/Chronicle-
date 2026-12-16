@@ -1,0 +1,18 @@
+{
+  "name": "Chronicle — Daily Logbook",
+  "short_name": "Chronicle",
+  "description": "A tactile daily activity logbook, time-blocking calendar, and voice-enabled journal.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#D95338",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
